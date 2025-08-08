@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F64DC8"
+    android:padding="20dp"
+    tools:context=".ResultActivity">
+
+    <ImageView
+        android:layout_marginTop="30dp"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/well_done"/>
+
+    <TextView
+        android:id="@+id/correct"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Correct Answer"
+        android:textSize="25sp"
+        android:background="#65E003"
+        android:fontFamily="@font/roboto_medium"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:id="@+id/wrong"
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wrong Answer"
+        android:textSize="25sp"
+        android:background="#F81414"
+        android:fontFamily="@font/roboto_medium"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:id="@+id/total"
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Answer"
+        android:textSize="25sp"
+        android:background="#FAE207"
+        android:fontFamily="@font/roboto_medium"
+        android:textAlignment="center"/>
+
+    <RelativeLayout
+        android:layout_width="170dp"
+        android:layout_height="170dp"
+        android:layout_marginTop="20dp">
+
+        <com.mikhaellopez.circularprogressbar.CircularProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/circularProgressBar"
+            app:cpb_background_progressbar_color="#DC2517"
+            app:cpb_background_progressbar_width="12dp"
+            app:cpb_progress_direction="to_right"
+            app:cpb_progress_max="5"
+            app:cpb_progressbar_color="#1BBD22"
+            app:cpb_progressbar_width="12dp"
+            app:cpb_round_border="false"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/result"
+            android:layout_centerInParent="true"
+            android:text="5"
+            android:textColor="#0217BA"
+            android:textSize="50sp"
+            android:textStyle="bold"/>
+
+
+    </RelativeLayout>
+
+    <Button
+        android:id="@+id/home"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Home"
+        android:layout_marginTop="20dp"
+        android:textSize="25sp"
+        android:backgroundTint="#3A611C"/>
+
+
+
+
+</LinearLayout>
